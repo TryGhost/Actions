@@ -4,7 +4,7 @@
 /***/ 6315:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
-const { IncomingWebhook } = __nccwpck_require__(2681);
+const { IncomingWebhook } = __nccwpck_require__(6616);
 
 function getStatusColor(statusInput) {
     if (statusInput === 'cancelled') {
@@ -207,7 +207,7 @@ exports.ConsoleLogger = ConsoleLogger;
 
 /***/ }),
 
-/***/ 3704:
+/***/ 3821:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
@@ -248,9 +248,9 @@ var __importStar = (this && this.__importStar) || (function () {
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IncomingWebhook = void 0;
 const p_retry_1 = __importStar(__nccwpck_require__(4917));
-const errors_1 = __nccwpck_require__(4270);
-const instrument_1 = __nccwpck_require__(6896);
-const logger_1 = __nccwpck_require__(1737);
+const errors_1 = __nccwpck_require__(3177);
+const instrument_1 = __nccwpck_require__(4383);
+const logger_1 = __nccwpck_require__(7846);
 /**
  * A client for Slack's Incoming Webhooks
  */
@@ -327,7 +327,7 @@ class IncomingWebhook {
                         'Content-Type': 'application/json',
                     },
                     body: JSON.stringify(messagePayload),
-                    redirect: 'error',
+                    redirect: 'manual',
                     signal,
                 });
                 if (!response.ok) {
@@ -362,7 +362,7 @@ exports.IncomingWebhook = IncomingWebhook;
 
 /***/ }),
 
-/***/ 5142:
+/***/ 897:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
@@ -403,9 +403,9 @@ var __importStar = (this && this.__importStar) || (function () {
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.WebhookTrigger = void 0;
 const p_retry_1 = __importStar(__nccwpck_require__(4917));
-const errors_1 = __nccwpck_require__(4270);
-const instrument_1 = __nccwpck_require__(6896);
-const logger_1 = __nccwpck_require__(1737);
+const errors_1 = __nccwpck_require__(3177);
+const instrument_1 = __nccwpck_require__(4383);
+const logger_1 = __nccwpck_require__(7846);
 /**
  * A client for Slack's Workflow Builder webhook triggers
  * @see {@link https://slack.com/help/articles/360041352714-Build-a-workflow--Create-a-workflow-that-starts-outside-of-Slack}
@@ -439,7 +439,8 @@ class WebhookTrigger {
             throw new Error('Webhook trigger URL is required');
         }
         this.url = url;
-        this.fetchFn = defaults.fetch ?? globalThis.fetch;
+        const resolvedFetch = defaults.fetch ?? globalThis.fetch;
+        this.fetchFn = (input, init) => resolvedFetch(input, init);
         this.timeout = defaults.timeout ?? 0;
         this.retryConfig = defaults.retryConfig ?? { retries: 0 };
         this.headers = {
@@ -469,7 +470,7 @@ class WebhookTrigger {
                         'Content-Type': 'application/json',
                     },
                     body: JSON.stringify(payload),
-                    redirect: 'error',
+                    redirect: 'manual',
                     signal,
                 });
                 if (!response.ok) {
@@ -508,7 +509,7 @@ exports.WebhookTrigger = WebhookTrigger;
 
 /***/ }),
 
-/***/ 4270:
+/***/ 3177:
 /***/ ((__unused_webpack_module, exports) => {
 
 "use strict";
@@ -576,7 +577,7 @@ exports.WebhookTriggerHTTPError = WebhookTriggerHTTPError;
 
 /***/ }),
 
-/***/ 2681:
+/***/ 6616:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
@@ -587,28 +588,28 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.WebhookTrigger = exports.retryPolicies = exports.LogLevel = exports.addAppMetadata = exports.IncomingWebhook = exports.WebhookTriggerRequestError = exports.WebhookTriggerHTTPError = exports.SlackWebhookError = exports.IncomingWebhookRequestError = exports.IncomingWebhookHTTPError = exports.ErrorCode = void 0;
-var errors_1 = __nccwpck_require__(4270);
+var errors_1 = __nccwpck_require__(3177);
 Object.defineProperty(exports, "ErrorCode", ({ enumerable: true, get: function () { return errors_1.ErrorCode; } }));
 Object.defineProperty(exports, "IncomingWebhookHTTPError", ({ enumerable: true, get: function () { return errors_1.IncomingWebhookHTTPError; } }));
 Object.defineProperty(exports, "IncomingWebhookRequestError", ({ enumerable: true, get: function () { return errors_1.IncomingWebhookRequestError; } }));
 Object.defineProperty(exports, "SlackWebhookError", ({ enumerable: true, get: function () { return errors_1.SlackWebhookError; } }));
 Object.defineProperty(exports, "WebhookTriggerHTTPError", ({ enumerable: true, get: function () { return errors_1.WebhookTriggerHTTPError; } }));
 Object.defineProperty(exports, "WebhookTriggerRequestError", ({ enumerable: true, get: function () { return errors_1.WebhookTriggerRequestError; } }));
-var IncomingWebhook_1 = __nccwpck_require__(3704);
+var IncomingWebhook_1 = __nccwpck_require__(3821);
 Object.defineProperty(exports, "IncomingWebhook", ({ enumerable: true, get: function () { return IncomingWebhook_1.IncomingWebhook; } }));
-var instrument_1 = __nccwpck_require__(6896);
+var instrument_1 = __nccwpck_require__(4383);
 Object.defineProperty(exports, "addAppMetadata", ({ enumerable: true, get: function () { return instrument_1.addAppMetadata; } }));
-var logger_1 = __nccwpck_require__(1737);
+var logger_1 = __nccwpck_require__(7846);
 Object.defineProperty(exports, "LogLevel", ({ enumerable: true, get: function () { return logger_1.LogLevel; } }));
-var retry_policies_1 = __nccwpck_require__(1982);
+var retry_policies_1 = __nccwpck_require__(8049);
 Object.defineProperty(exports, "retryPolicies", ({ enumerable: true, get: function () { return __importDefault(retry_policies_1).default; } }));
-var WebhookTrigger_1 = __nccwpck_require__(5142);
+var WebhookTrigger_1 = __nccwpck_require__(897);
 Object.defineProperty(exports, "WebhookTrigger", ({ enumerable: true, get: function () { return WebhookTrigger_1.WebhookTrigger; } }));
 //# sourceMappingURL=index.js.map
 
 /***/ }),
 
-/***/ 6896:
+/***/ 4383:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
@@ -650,7 +651,7 @@ Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.addAppMetadata = addAppMetadata;
 exports.getUserAgent = getUserAgent;
 const os = __importStar(__nccwpck_require__(8161));
-const packageJson = __nccwpck_require__(6657);
+const packageJson = __nccwpck_require__(7022);
 /**
  * Replaces occurrences of '/' with ':' in a string, since '/' is meaningful inside User-Agent strings as a separator.
  */
@@ -683,7 +684,7 @@ function getUserAgent() {
 
 /***/ }),
 
-/***/ 1737:
+/***/ 7846:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
 "use strict";
@@ -719,7 +720,7 @@ function getLogger(name, level, existingLogger) {
 
 /***/ }),
 
-/***/ 1982:
+/***/ 8049:
 /***/ ((__unused_webpack_module, exports) => {
 
 "use strict";
@@ -1416,11 +1417,11 @@ module.exports = require("util");
 
 /***/ }),
 
-/***/ 6657:
+/***/ 7022:
 /***/ ((module) => {
 
 "use strict";
-module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.1.0","description":"Official library for using webhooks on the Slack Platform","author":"Slack Technologies, LLC","license":"MIT","keywords":["slack","request","client","http","api","proxy"],"main":"dist/index.js","types":"./dist/index.d.ts","files":["dist/**/*"],"engines":{"node":">= 20","npm":">=9.6.4"},"repository":{"type":"git","url":"git+https://github.com/slackapi/node-slack-sdk.git"},"homepage":"https://docs.slack.dev/tools/node-slack-sdk/webhook/","publishConfig":{"access":"public"},"bugs":{"url":"https://github.com/slackapi/node-slack-sdk/issues"},"scripts":{"build":"npm run build:clean && tsc","build:clean":"shx rm -rf ./dist","docs":"npx typedoc --plugin typedoc-plugin-markdown","prepack":"npm run build","test":"npm run build && node --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/instrument.test.ts src/retry-policies.test.ts","test:coverage":"npm run build && node --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/instrument.test.ts src/retry-policies.test.ts"},"dependencies":{"@slack/logger":"^5.0.0","@slack/types":"^3.3.1","@types/node":">=20","@types/retry":"0.12.5","p-retry":"^4.6.2","retry":"^0.13.1"},"devDependencies":{"nock":"^14.0.17"}}');
+module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.1.1","description":"Official library for using webhooks on the Slack Platform","author":"Slack Technologies, LLC","license":"MIT","keywords":["slack","request","client","http","api","proxy"],"main":"dist/index.js","types":"./dist/index.d.ts","files":["dist/**/*"],"engines":{"node":">= 20","npm":">=9.6.4"},"repository":{"type":"git","url":"git+https://github.com/slackapi/node-slack-sdk.git"},"homepage":"https://docs.slack.dev/tools/node-slack-sdk/webhook/","publishConfig":{"access":"public"},"bugs":{"url":"https://github.com/slackapi/node-slack-sdk/issues"},"scripts":{"build":"npm run build:clean && tsc","build:clean":"shx rm -rf ./dist","docs":"npx typedoc --plugin typedoc-plugin-markdown","prepack":"npm run build","test":"npm run build && node --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/instrument.test.ts src/retry-policies.test.ts","test:coverage":"npm run build && node --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/instrument.test.ts src/retry-policies.test.ts"},"dependencies":{"@slack/logger":"^5.0.0","@slack/types":"^3.3.1","@types/node":">=20","@types/retry":"0.12.5","p-retry":"^4.6.2","retry":"^0.13.1"},"devDependencies":{"nock":"^14.0.17"}}');
 
 /***/ })
 
