@@ -13,7 +13,7 @@ async function getCore() {
     }
 
     if (!corePromise) {
-        corePromise = Promise.all(/* import() */[__nccwpck_require__.e(521), __nccwpck_require__.e(70)]).then(__nccwpck_require__.bind(__nccwpck_require__, 3070)).then((core) => core.default ?? core);
+        corePromise = Promise.all(/* import() */[__nccwpck_require__.e(168), __nccwpck_require__.e(70)]).then(__nccwpck_require__.bind(__nccwpck_require__, 3070)).then((core) => core.default ?? core);
     }
 
     return corePromise;
@@ -44,7 +44,7 @@ async function getGitHub() {
     }
 
     if (!githubPromise) {
-        githubPromise = Promise.all(/* import() */[__nccwpck_require__.e(521), __nccwpck_require__.e(437)]).then(__nccwpck_require__.bind(__nccwpck_require__, 4437)).then((github) => github.default ?? github);
+        githubPromise = Promise.all(/* import() */[__nccwpck_require__.e(168), __nccwpck_require__.e(574)]).then(__nccwpck_require__.bind(__nccwpck_require__, 5574)).then((github) => github.default ?? github);
     }
 
     return githubPromise;
