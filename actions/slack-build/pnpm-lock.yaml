@@ -189,8 +189,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@slack/webhook':
-        specifier: 8.1.1
-        version: 8.1.1
+        specifier: 8.1.2
+        version: 8.1.2
       '@vercel/ncc':
         specifier: 0.45.0
         version: 0.45.0
@@ -614,8 +614,8 @@ packages:
     resolution: {integrity: sha512-Lrv9kU0D32U6H786tZv1kEEQNHPmcuztPUM6KsFHKdfVT7mLsUIrLYZ2DPk5DuYRLJfWe93jVoCGWO8EyP6U9Q==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
-  '@slack/webhook@8.1.1':
-    resolution: {integrity: sha512-IdwKD62OglCk6bC2AVKxbbD6sx5PUjedIjBVn6QF+wl+Sel/eNcYBthOS16SIBddQpMp9YdmQHRPttxu+WIDvQ==}
+  '@slack/webhook@8.1.2':
+    resolution: {integrity: sha512-1J1SpkGkKnoYrq+ljZ7edhGCbGBR0zYLDtfNxukqMYE+n3TdfGYd1xBelBb70BX4+tS8vJOCMsTloiF/YWk+iw==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@types/chai@5.2.3':
@@ -1204,7 +1204,7 @@ snapshots:
 
   '@slack/types@3.5.0': {}
 
-  '@slack/webhook@8.1.1':
+  '@slack/webhook@8.1.2':
     dependencies:
       '@slack/logger': 5.0.0
       '@slack/types': 3.5.0
