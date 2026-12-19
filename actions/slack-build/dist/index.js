@@ -1,10 +1,10 @@
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 6315:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5032
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
-const { IncomingWebhook } = __nccwpck_require__(6627);
+const { IncomingWebhook } = __nccwpck_require__(5966);
 
 function getStatusColor(statusInput) {
     if (statusInput === 'cancelled') {
@@ -70,7 +70,7 @@ function buildSlackMessage(statusInput, env = process.env) {
 }
 
 async function getCore() {
-    const coreModule = await __nccwpck_require__.e(/* import() */ 70).then(__nccwpck_require__.bind(__nccwpck_require__, 3070));
+    const coreModule = await __nccwpck_require__.e(/* import() */ 723).then(__nccwpck_require__.bind(__nccwpck_require__, 6723));
 
     return coreModule.default ?? coreModule;
 }
@@ -100,10 +100,10 @@ module.exports = {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 6449:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 5928
+(__unused_webpack_module, exports) {
 
 "use strict";
 
@@ -205,10 +205,10 @@ class ConsoleLogger {
 exports.ConsoleLogger = ConsoleLogger;
 //# sourceMappingURL=index.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 6366:
-/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+/***/ 823
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
 
@@ -247,10 +247,10 @@ var __importStar = (this && this.__importStar) || (function () {
 })();
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IncomingWebhook = void 0;
-const p_retry_1 = __importStar(__nccwpck_require__(4917));
-const errors_1 = __nccwpck_require__(4940);
-const instrument_1 = __nccwpck_require__(610);
-const logger_1 = __nccwpck_require__(9139);
+const p_retry_1 = __importStar(__nccwpck_require__(2918));
+const errors_1 = __nccwpck_require__(7731);
+const instrument_1 = __nccwpck_require__(4597);
+const logger_1 = __nccwpck_require__(844);
 /**
  * A client for Slack's Incoming Webhooks
  */
@@ -360,10 +360,10 @@ class IncomingWebhook {
 exports.IncomingWebhook = IncomingWebhook;
 //# sourceMappingURL=IncomingWebhook.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 4388:
-/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+/***/ 1475
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
 
@@ -402,10 +402,10 @@ var __importStar = (this && this.__importStar) || (function () {
 })();
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.WebhookTrigger = void 0;
-const p_retry_1 = __importStar(__nccwpck_require__(4917));
-const errors_1 = __nccwpck_require__(4940);
-const instrument_1 = __nccwpck_require__(610);
-const logger_1 = __nccwpck_require__(9139);
+const p_retry_1 = __importStar(__nccwpck_require__(2918));
+const errors_1 = __nccwpck_require__(7731);
+const instrument_1 = __nccwpck_require__(4597);
+const logger_1 = __nccwpck_require__(844);
 /**
  * A client for Slack's Workflow Builder webhook triggers
  * @see {@link https://slack.com/help/articles/360041352714-Build-a-workflow--Create-a-workflow-that-starts-outside-of-Slack}
@@ -507,10 +507,10 @@ class WebhookTrigger {
 exports.WebhookTrigger = WebhookTrigger;
 //# sourceMappingURL=WebhookTrigger.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 4940:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 7731
+(__unused_webpack_module, exports) {
 
 "use strict";
 
@@ -575,39 +575,40 @@ class WebhookTriggerHTTPError extends SlackWebhookError {
 exports.WebhookTriggerHTTPError = WebhookTriggerHTTPError;
 //# sourceMappingURL=errors.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 6627:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+/***/ 5966
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
+var __webpack_unused_export__;
 
 /// <reference lib="es2017" />
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.WebhookTrigger = exports.retryPolicies = exports.LogLevel = exports.addAppMetadata = exports.IncomingWebhook = exports.WebhookTriggerRequestError = exports.WebhookTriggerHTTPError = exports.SlackWebhookError = exports.IncomingWebhookRequestError = exports.IncomingWebhookHTTPError = exports.ErrorCode = void 0;
-var errors_1 = __nccwpck_require__(4940);
-Object.defineProperty(exports, "ErrorCode", ({ enumerable: true, get: function () { return errors_1.ErrorCode; } }));
-Object.defineProperty(exports, "IncomingWebhookHTTPError", ({ enumerable: true, get: function () { return errors_1.IncomingWebhookHTTPError; } }));
-Object.defineProperty(exports, "IncomingWebhookRequestError", ({ enumerable: true, get: function () { return errors_1.IncomingWebhookRequestError; } }));
-Object.defineProperty(exports, "SlackWebhookError", ({ enumerable: true, get: function () { return errors_1.SlackWebhookError; } }));
-Object.defineProperty(exports, "WebhookTriggerHTTPError", ({ enumerable: true, get: function () { return errors_1.WebhookTriggerHTTPError; } }));
-Object.defineProperty(exports, "WebhookTriggerRequestError", ({ enumerable: true, get: function () { return errors_1.WebhookTriggerRequestError; } }));
-var IncomingWebhook_1 = __nccwpck_require__(6366);
+__webpack_unused_export__ = ({ value: true });
+__webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = exports.IncomingWebhook = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = __webpack_unused_export__ = void 0;
+var errors_1 = __nccwpck_require__(7731);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.ErrorCode; } });
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.IncomingWebhookHTTPError; } });
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.IncomingWebhookRequestError; } });
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.SlackWebhookError; } });
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.WebhookTriggerHTTPError; } });
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return errors_1.WebhookTriggerRequestError; } });
+var IncomingWebhook_1 = __nccwpck_require__(823);
 Object.defineProperty(exports, "IncomingWebhook", ({ enumerable: true, get: function () { return IncomingWebhook_1.IncomingWebhook; } }));
-var instrument_1 = __nccwpck_require__(610);
-Object.defineProperty(exports, "addAppMetadata", ({ enumerable: true, get: function () { return instrument_1.addAppMetadata; } }));
-var logger_1 = __nccwpck_require__(9139);
-Object.defineProperty(exports, "LogLevel", ({ enumerable: true, get: function () { return logger_1.LogLevel; } }));
-var retry_policies_1 = __nccwpck_require__(4396);
-Object.defineProperty(exports, "retryPolicies", ({ enumerable: true, get: function () { return retry_policies_1.retryPolicies; } }));
-var WebhookTrigger_1 = __nccwpck_require__(4388);
-Object.defineProperty(exports, "WebhookTrigger", ({ enumerable: true, get: function () { return WebhookTrigger_1.WebhookTrigger; } }));
+var instrument_1 = __nccwpck_require__(4597);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return instrument_1.addAppMetadata; } });
+var logger_1 = __nccwpck_require__(844);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return logger_1.LogLevel; } });
+var retry_policies_1 = __nccwpck_require__(1579);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return retry_policies_1.retryPolicies; } });
+var WebhookTrigger_1 = __nccwpck_require__(1475);
+__webpack_unused_export__ = ({ enumerable: true, get: function () { return WebhookTrigger_1.WebhookTrigger; } });
 //# sourceMappingURL=index.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 610:
-/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+/***/ 4597
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
 
@@ -679,18 +680,18 @@ function getUserAgent() {
 }
 //# sourceMappingURL=instrument.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 9139:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+/***/ 844
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.LogLevel = void 0;
 exports.getLogger = getLogger;
-const logger_1 = __nccwpck_require__(6449);
-var logger_2 = __nccwpck_require__(6449);
+const logger_1 = __nccwpck_require__(5928);
+var logger_2 = __nccwpck_require__(5928);
 Object.defineProperty(exports, "LogLevel", ({ enumerable: true, get: function () { return logger_2.LogLevel; } }));
 let instanceCount = 0;
 /**
@@ -715,10 +716,10 @@ function getLogger(name, level, existingLogger) {
 }
 //# sourceMappingURL=logger.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 4396:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 1579
+(__unused_webpack_module, exports) {
 
 "use strict";
 
@@ -756,14 +757,14 @@ exports.retryPolicies = {
 exports["default"] = exports.retryPolicies;
 //# sourceMappingURL=retry-policies.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 4917:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2918
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 "use strict";
 
-const retry = __nccwpck_require__(5236);
+const retry = __nccwpck_require__(8573);
 
 const networkErrorMsgs = [
 	'Failed to fetch', // Chrome
@@ -849,19 +850,19 @@ module.exports["default"] = pRetry;
 module.exports.AbortError = AbortError;
 
 
-/***/ }),
+/***/ },
 
-/***/ 5236:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8573
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
-module.exports = __nccwpck_require__(9354);
+module.exports = __nccwpck_require__(1923);
 
-/***/ }),
+/***/ },
 
-/***/ 9354:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+/***/ 1923
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
-var RetryOperation = __nccwpck_require__(332);
+var RetryOperation = __nccwpck_require__(6797);
 
 exports.operation = function(options) {
   var timeouts = exports.timeouts(options);
@@ -963,10 +964,10 @@ exports.wrap = function(obj, options, methods) {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 332:
-/***/ ((module) => {
+/***/ 6797
+(module) {
 
 function RetryOperation(timeouts, options) {
   // Compatibility for the old (timeouts, retryForever) signature
@@ -1132,295 +1133,295 @@ RetryOperation.prototype.mainError = function() {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 2613:
-/***/ ((module) => {
+/***/ 2613
+(module) {
 
 "use strict";
 module.exports = require("assert");
 
-/***/ }),
+/***/ },
 
-/***/ 5317:
-/***/ ((module) => {
+/***/ 7698
+(module) {
 
 "use strict";
 module.exports = require("child_process");
 
-/***/ }),
+/***/ },
 
-/***/ 6982:
-/***/ ((module) => {
+/***/ 6982
+(module) {
 
 "use strict";
 module.exports = require("crypto");
 
-/***/ }),
+/***/ },
 
-/***/ 4434:
-/***/ ((module) => {
+/***/ 4434
+(module) {
 
 "use strict";
 module.exports = require("events");
 
-/***/ }),
+/***/ },
 
-/***/ 9896:
-/***/ ((module) => {
+/***/ 9896
+(module) {
 
 "use strict";
 module.exports = require("fs");
 
-/***/ }),
+/***/ },
 
-/***/ 8611:
-/***/ ((module) => {
+/***/ 8611
+(module) {
 
 "use strict";
 module.exports = require("http");
 
-/***/ }),
+/***/ },
 
-/***/ 5692:
-/***/ ((module) => {
+/***/ 5692
+(module) {
 
 "use strict";
 module.exports = require("https");
 
-/***/ }),
+/***/ },
 
-/***/ 9278:
-/***/ ((module) => {
+/***/ 9278
+(module) {
 
 "use strict";
 module.exports = require("net");
 
-/***/ }),
+/***/ },
 
-/***/ 4589:
-/***/ ((module) => {
+/***/ 4589
+(module) {
 
 "use strict";
 module.exports = require("node:assert");
 
-/***/ }),
+/***/ },
 
-/***/ 6698:
-/***/ ((module) => {
+/***/ 6698
+(module) {
 
 "use strict";
 module.exports = require("node:async_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 4573:
-/***/ ((module) => {
+/***/ 4573
+(module) {
 
 "use strict";
 module.exports = require("node:buffer");
 
-/***/ }),
+/***/ },
 
-/***/ 7540:
-/***/ ((module) => {
+/***/ 7540
+(module) {
 
 "use strict";
 module.exports = require("node:console");
 
-/***/ }),
+/***/ },
 
-/***/ 7598:
-/***/ ((module) => {
+/***/ 7598
+(module) {
 
 "use strict";
 module.exports = require("node:crypto");
 
-/***/ }),
+/***/ },
 
-/***/ 3053:
-/***/ ((module) => {
+/***/ 3053
+(module) {
 
 "use strict";
 module.exports = require("node:diagnostics_channel");
 
-/***/ }),
+/***/ },
 
-/***/ 8229:
-/***/ ((module) => {
+/***/ 610
+(module) {
 
 "use strict";
 module.exports = require("node:dns");
 
-/***/ }),
+/***/ },
 
-/***/ 8474:
-/***/ ((module) => {
+/***/ 8474
+(module) {
 
 "use strict";
 module.exports = require("node:events");
 
-/***/ }),
+/***/ },
 
-/***/ 7067:
-/***/ ((module) => {
+/***/ 7067
+(module) {
 
 "use strict";
 module.exports = require("node:http");
 
-/***/ }),
+/***/ },
 
-/***/ 2467:
-/***/ ((module) => {
+/***/ 2467
+(module) {
 
 "use strict";
 module.exports = require("node:http2");
 
-/***/ }),
+/***/ },
 
-/***/ 7030:
-/***/ ((module) => {
+/***/ 7030
+(module) {
 
 "use strict";
 module.exports = require("node:net");
 
-/***/ }),
+/***/ },
 
-/***/ 8161:
-/***/ ((module) => {
+/***/ 8161
+(module) {
 
 "use strict";
 module.exports = require("node:os");
 
-/***/ }),
+/***/ },
 
-/***/ 643:
-/***/ ((module) => {
+/***/ 643
+(module) {
 
 "use strict";
 module.exports = require("node:perf_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 1792:
-/***/ ((module) => {
+/***/ 1792
+(module) {
 
 "use strict";
 module.exports = require("node:querystring");
 
-/***/ }),
+/***/ },
 
-/***/ 7075:
-/***/ ((module) => {
+/***/ 7075
+(module) {
 
 "use strict";
 module.exports = require("node:stream");
 
-/***/ }),
+/***/ },
 
-/***/ 1692:
-/***/ ((module) => {
+/***/ 1692
+(module) {
 
 "use strict";
 module.exports = require("node:tls");
 
-/***/ }),
+/***/ },
 
-/***/ 3136:
-/***/ ((module) => {
+/***/ 3136
+(module) {
 
 "use strict";
 module.exports = require("node:url");
 
-/***/ }),
+/***/ },
 
-/***/ 7975:
-/***/ ((module) => {
+/***/ 7975
+(module) {
 
 "use strict";
 module.exports = require("node:util");
 
-/***/ }),
+/***/ },
 
-/***/ 3429:
-/***/ ((module) => {
+/***/ 3429
+(module) {
 
 "use strict";
 module.exports = require("node:util/types");
 
-/***/ }),
+/***/ },
 
-/***/ 5919:
-/***/ ((module) => {
+/***/ 5919
+(module) {
 
 "use strict";
 module.exports = require("node:worker_threads");
 
-/***/ }),
+/***/ },
 
-/***/ 8522:
-/***/ ((module) => {
+/***/ 8522
+(module) {
 
 "use strict";
 module.exports = require("node:zlib");
 
-/***/ }),
+/***/ },
 
-/***/ 857:
-/***/ ((module) => {
+/***/ 857
+(module) {
 
 "use strict";
 module.exports = require("os");
 
-/***/ }),
+/***/ },
 
-/***/ 6928:
-/***/ ((module) => {
+/***/ 6928
+(module) {
 
 "use strict";
 module.exports = require("path");
 
-/***/ }),
+/***/ },
 
-/***/ 3193:
-/***/ ((module) => {
+/***/ 3193
+(module) {
 
 "use strict";
 module.exports = require("string_decoder");
 
-/***/ }),
+/***/ },
 
-/***/ 3557:
-/***/ ((module) => {
+/***/ 3557
+(module) {
 
 "use strict";
 module.exports = require("timers");
 
-/***/ }),
+/***/ },
 
-/***/ 4756:
-/***/ ((module) => {
+/***/ 4756
+(module) {
 
 "use strict";
 module.exports = require("tls");
 
-/***/ }),
+/***/ },
 
-/***/ 9023:
-/***/ ((module) => {
+/***/ 9023
+(module) {
 
 "use strict";
 module.exports = require("util");
 
-/***/ }),
+/***/ },
 
-/***/ 2451:
-/***/ ((module) => {
+/***/ 2451
+(module) {
 
 "use strict";
 module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.1.2","description":"Official library for using webhooks on the Slack Platform","author":"Slack Technologies, LLC","license":"MIT","keywords":["slack","request","client","http","api","proxy"],"main":"dist/index.js","types":"./dist/index.d.ts","files":["dist/**/*"],"engines":{"node":">= 20","npm":">=9.6.4"},"repository":{"type":"git","url":"git+https://github.com/slackapi/node-slack-sdk.git"},"homepage":"https://docs.slack.dev/tools/node-slack-sdk/webhook/","publishConfig":{"access":"public"},"bugs":{"url":"https://github.com/slackapi/node-slack-sdk/issues"},"scripts":{"build":"npm run build:clean && tsc","build:clean":"shx rm -rf ./dist","docs":"npx typedoc --plugin typedoc-plugin-markdown","prepack":"npm run build","test":"npm run build && node --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/index.test.ts src/instrument.test.ts src/retry-policies.test.ts","test:coverage":"npm run build && node --experimental-test-coverage --experimental-test-isolation=none --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info --test-reporter=junit --test-reporter-destination=test-results.xml --import tsx --test src/IncomingWebhook.test.ts src/WebhookTrigger.test.ts src/index.test.ts src/instrument.test.ts src/retry-policies.test.ts"},"dependencies":{"@slack/logger":"^5.0.0","@slack/types":"^3.5.0","@types/node":">=20","@types/retry":"0.12.5","p-retry":"^4.6.2","retry":"^0.13.1"},"devDependencies":{"nock":"^14.0.17"}}');
 
-/***/ })
+/***/ }
 
 /******/ 	});
 /************************************************************************/
@@ -1482,7 +1483,7 @@ module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.
 /******/ 			__nccwpck_require__.r(ns);
 /******/ 			var def = {};
 /******/ 			leafPrototypes = leafPrototypes || [null, getProto({}), getProto([]), getProto(getProto)];
-/******/ 			for(var current = mode & 2 && value; typeof current == 'object' && !~leafPrototypes.indexOf(current); current = getProto(current)) {
+/******/ 			for(var current = mode & 2 && value; (typeof current == 'object' || typeof current == 'function') && !~leafPrototypes.indexOf(current); current = getProto(current)) {
 /******/ 				Object.getOwnPropertyNames(current).forEach((key) => (def[key] = () => (value[key])));
 /******/ 			}
 /******/ 			def['default'] = () => (value);
@@ -1571,7 +1572,10 @@ module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.
 /******/ 			// "1" is the signal for "already loaded"
 /******/ 			if(!installedChunks[chunkId]) {
 /******/ 				if(true) { // all chunks have JS
-/******/ 					installChunk(require("./" + __nccwpck_require__.u(chunkId)));
+/******/ 					var installedChunk = require("./" + __nccwpck_require__.u(chunkId));
+/******/ 					if (!installedChunks[chunkId]) {
+/******/ 						installChunk(installedChunk);
+/******/ 					}
 /******/ 				} else installedChunks[chunkId] = 1;
 /******/ 			}
 /******/ 		};
@@ -1588,7 +1592,7 @@ module.exports = /*#__PURE__*/JSON.parse('{"name":"@slack/webhook","version":"8.
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module is referenced by other modules so it can't be inlined
-/******/ 	var __webpack_exports__ = __nccwpck_require__(6315);
+/******/ 	var __webpack_exports__ = __nccwpck_require__(5032);
 /******/ 	module.exports = __webpack_exports__;
 /******/ 	
 /******/ })()

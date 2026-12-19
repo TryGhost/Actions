@@ -1,8 +1,8 @@
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 2037:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2432
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 let coreOverride;
 let corePromise;
@@ -13,7 +13,7 @@ async function getCore() {
     }
 
     if (!corePromise) {
-        corePromise = Promise.all(/* import() */[__nccwpck_require__.e(168), __nccwpck_require__.e(70)]).then(__nccwpck_require__.bind(__nccwpck_require__, 3070)).then((core) => core.default ?? core);
+        corePromise = Promise.all(/* import() */[__nccwpck_require__.e(840), __nccwpck_require__.e(723)]).then(__nccwpck_require__.bind(__nccwpck_require__, 6723)).then((core) => core.default ?? core);
     }
 
     return corePromise;
@@ -30,10 +30,10 @@ module.exports = {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 7569:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7968
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 let githubOverride;
 let githubPromise;
@@ -44,7 +44,7 @@ async function getGitHub() {
     }
 
     if (!githubPromise) {
-        githubPromise = Promise.all(/* import() */[__nccwpck_require__.e(168), __nccwpck_require__.e(120)]).then(__nccwpck_require__.bind(__nccwpck_require__, 6120)).then((github) => github.default ?? github);
+        githubPromise = Promise.all(/* import() */[__nccwpck_require__.e(840), __nccwpck_require__.e(873)]).then(__nccwpck_require__.bind(__nccwpck_require__, 6873)).then((github) => github.default ?? github);
     }
 
     return githubPromise;
@@ -61,10 +61,10 @@ module.exports = {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 2110:
-/***/ ((module) => {
+/***/ 8171
+(module) {
 
 module.exports = {
     SUPPORT_REQUEST: `Hey @{issue-author} 👋 We ask that you please do not use GitHub for help or support 😄. We use GitHub solely for bug-tracking and community-driven development.
@@ -113,13 +113,13 @@ We've reviewed your bug report and believe the issue is environment specific, ra
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 9243:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1100
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
-const { getCore } = __nccwpck_require__(2037);
-const { getGitHub } = __nccwpck_require__(7569);
+const { getCore } = __nccwpck_require__(2432);
+const { getGitHub } = __nccwpck_require__(7968);
 
 module.exports = class Helpers {
     static CORE_TEAM_TRIAGERS = ['ErisDS'];
@@ -532,279 +532,279 @@ function patchAddsNonEmptyValue(patch) {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2613:
-/***/ ((module) => {
+/***/ 2613
+(module) {
 
 "use strict";
 module.exports = require("assert");
 
-/***/ }),
+/***/ },
 
-/***/ 5317:
-/***/ ((module) => {
+/***/ 7698
+(module) {
 
 "use strict";
 module.exports = require("child_process");
 
-/***/ }),
+/***/ },
 
-/***/ 6982:
-/***/ ((module) => {
+/***/ 6982
+(module) {
 
 "use strict";
 module.exports = require("crypto");
 
-/***/ }),
+/***/ },
 
-/***/ 4434:
-/***/ ((module) => {
+/***/ 4434
+(module) {
 
 "use strict";
 module.exports = require("events");
 
-/***/ }),
+/***/ },
 
-/***/ 9896:
-/***/ ((module) => {
+/***/ 9896
+(module) {
 
 "use strict";
 module.exports = require("fs");
 
-/***/ }),
+/***/ },
 
-/***/ 8611:
-/***/ ((module) => {
+/***/ 8611
+(module) {
 
 "use strict";
 module.exports = require("http");
 
-/***/ }),
+/***/ },
 
-/***/ 5692:
-/***/ ((module) => {
+/***/ 5692
+(module) {
 
 "use strict";
 module.exports = require("https");
 
-/***/ }),
+/***/ },
 
-/***/ 9278:
-/***/ ((module) => {
+/***/ 9278
+(module) {
 
 "use strict";
 module.exports = require("net");
 
-/***/ }),
+/***/ },
 
-/***/ 4589:
-/***/ ((module) => {
+/***/ 4589
+(module) {
 
 "use strict";
 module.exports = require("node:assert");
 
-/***/ }),
+/***/ },
 
-/***/ 6698:
-/***/ ((module) => {
+/***/ 6698
+(module) {
 
 "use strict";
 module.exports = require("node:async_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 4573:
-/***/ ((module) => {
+/***/ 4573
+(module) {
 
 "use strict";
 module.exports = require("node:buffer");
 
-/***/ }),
+/***/ },
 
-/***/ 7540:
-/***/ ((module) => {
+/***/ 7540
+(module) {
 
 "use strict";
 module.exports = require("node:console");
 
-/***/ }),
+/***/ },
 
-/***/ 7598:
-/***/ ((module) => {
+/***/ 7598
+(module) {
 
 "use strict";
 module.exports = require("node:crypto");
 
-/***/ }),
+/***/ },
 
-/***/ 3053:
-/***/ ((module) => {
+/***/ 3053
+(module) {
 
 "use strict";
 module.exports = require("node:diagnostics_channel");
 
-/***/ }),
+/***/ },
 
-/***/ 610:
-/***/ ((module) => {
+/***/ 610
+(module) {
 
 "use strict";
 module.exports = require("node:dns");
 
-/***/ }),
+/***/ },
 
-/***/ 8474:
-/***/ ((module) => {
+/***/ 8474
+(module) {
 
 "use strict";
 module.exports = require("node:events");
 
-/***/ }),
+/***/ },
 
-/***/ 7067:
-/***/ ((module) => {
+/***/ 7067
+(module) {
 
 "use strict";
 module.exports = require("node:http");
 
-/***/ }),
+/***/ },
 
-/***/ 2467:
-/***/ ((module) => {
+/***/ 2467
+(module) {
 
 "use strict";
 module.exports = require("node:http2");
 
-/***/ }),
+/***/ },
 
-/***/ 7030:
-/***/ ((module) => {
+/***/ 7030
+(module) {
 
 "use strict";
 module.exports = require("node:net");
 
-/***/ }),
+/***/ },
 
-/***/ 643:
-/***/ ((module) => {
+/***/ 643
+(module) {
 
 "use strict";
 module.exports = require("node:perf_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 1792:
-/***/ ((module) => {
+/***/ 1792
+(module) {
 
 "use strict";
 module.exports = require("node:querystring");
 
-/***/ }),
+/***/ },
 
-/***/ 7075:
-/***/ ((module) => {
+/***/ 7075
+(module) {
 
 "use strict";
 module.exports = require("node:stream");
 
-/***/ }),
+/***/ },
 
-/***/ 1692:
-/***/ ((module) => {
+/***/ 1692
+(module) {
 
 "use strict";
 module.exports = require("node:tls");
 
-/***/ }),
+/***/ },
 
-/***/ 3136:
-/***/ ((module) => {
+/***/ 3136
+(module) {
 
 "use strict";
 module.exports = require("node:url");
 
-/***/ }),
+/***/ },
 
-/***/ 7975:
-/***/ ((module) => {
+/***/ 7975
+(module) {
 
 "use strict";
 module.exports = require("node:util");
 
-/***/ }),
+/***/ },
 
-/***/ 3429:
-/***/ ((module) => {
+/***/ 3429
+(module) {
 
 "use strict";
 module.exports = require("node:util/types");
 
-/***/ }),
+/***/ },
 
-/***/ 5919:
-/***/ ((module) => {
+/***/ 5919
+(module) {
 
 "use strict";
 module.exports = require("node:worker_threads");
 
-/***/ }),
+/***/ },
 
-/***/ 8522:
-/***/ ((module) => {
+/***/ 8522
+(module) {
 
 "use strict";
 module.exports = require("node:zlib");
 
-/***/ }),
+/***/ },
 
-/***/ 857:
-/***/ ((module) => {
+/***/ 857
+(module) {
 
 "use strict";
 module.exports = require("os");
 
-/***/ }),
+/***/ },
 
-/***/ 6928:
-/***/ ((module) => {
+/***/ 6928
+(module) {
 
 "use strict";
 module.exports = require("path");
 
-/***/ }),
+/***/ },
 
-/***/ 3193:
-/***/ ((module) => {
+/***/ 3193
+(module) {
 
 "use strict";
 module.exports = require("string_decoder");
 
-/***/ }),
+/***/ },
 
-/***/ 3557:
-/***/ ((module) => {
+/***/ 3557
+(module) {
 
 "use strict";
 module.exports = require("timers");
 
-/***/ }),
+/***/ },
 
-/***/ 4756:
-/***/ ((module) => {
+/***/ 4756
+(module) {
 
 "use strict";
 module.exports = require("tls");
 
-/***/ }),
+/***/ },
 
-/***/ 9023:
-/***/ ((module) => {
+/***/ 9023
+(module) {
 
 "use strict";
 module.exports = require("util");
 
-/***/ })
+/***/ }
 
 /******/ 	});
 /************************************************************************/
@@ -866,7 +866,7 @@ module.exports = require("util");
 /******/ 			__nccwpck_require__.r(ns);
 /******/ 			var def = {};
 /******/ 			leafPrototypes = leafPrototypes || [null, getProto({}), getProto([]), getProto(getProto)];
-/******/ 			for(var current = mode & 2 && value; typeof current == 'object' && !~leafPrototypes.indexOf(current); current = getProto(current)) {
+/******/ 			for(var current = mode & 2 && value; (typeof current == 'object' || typeof current == 'function') && !~leafPrototypes.indexOf(current); current = getProto(current)) {
 /******/ 				Object.getOwnPropertyNames(current).forEach((key) => (def[key] = () => (value[key])));
 /******/ 			}
 /******/ 			def['default'] = () => (value);
@@ -955,7 +955,10 @@ module.exports = require("util");
 /******/ 			// "1" is the signal for "already loaded"
 /******/ 			if(!installedChunks[chunkId]) {
 /******/ 				if(true) { // all chunks have JS
-/******/ 					installChunk(require("./" + __nccwpck_require__.u(chunkId)));
+/******/ 					var installedChunk = require("./" + __nccwpck_require__.u(chunkId));
+/******/ 					if (!installedChunks[chunkId]) {
+/******/ 						installChunk(installedChunk);
+/******/ 					}
 /******/ 				} else installedChunks[chunkId] = 1;
 /******/ 			}
 /******/ 		};
@@ -969,11 +972,11 @@ module.exports = require("util");
 /******/ 	
 /************************************************************************/
 var __webpack_exports__ = {};
-const { getCore } = __nccwpck_require__(2037);
-const { getGitHub } = __nccwpck_require__(7569);
+const { getCore } = __nccwpck_require__(2432);
+const { getGitHub } = __nccwpck_require__(7968);
 
-const Helpers = __nccwpck_require__(9243);
-const comments = __nccwpck_require__(2110);
+const Helpers = __nccwpck_require__(1100);
+const comments = __nccwpck_require__(8171);
 
 async function main() {
     const core = await getCore();

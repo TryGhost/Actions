@@ -16,7 +16,7 @@
     "devDependencies": {
         "@actions/core": "3.0.1",
         "@slack/webhook": "8.1.2",
-        "@vercel/ncc": "0.45.0",
+        "@vercel/ncc": "0.45.1",
         "@vitest/coverage-v8": "5.1.2",
         "oxfmt": "0.82.0",
         "oxlint": "1.97.0",
