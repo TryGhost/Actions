@@ -9874,7 +9874,7 @@ module.exports = RetryHandler
 "use strict";
 
 const { isIP } = __webpack_require__(7030)
-const { lookup } = __webpack_require__(610)
+const { lookup } = __webpack_require__(8229)
 const DecoratorHandler = __webpack_require__(887)
 const { InvalidArgumentError, InformationalError } = __webpack_require__(9791)
 const maxInt = Math.pow(2, 31) - 1
